@@ -1,0 +1,15 @@
+"variable","source","n"
+"nb_of_Threads","Group_CollectionSegmentLithoCores_HT",9
+"nb_of_Threads","Observed",1158
+"nb_of_Threads","Rule_HT_No",96
+"nb_of_Threads","Rule_HT_Yes",25
+"nb_of_Threads","Rule_XeonPhi",8
+"Processor_Base_Frequency","Median_Group",1
+"Processor_Base_Frequency","Observed",1295
+"TDP","Median_AtomMobileZ",16
+"TDP","Observed",1280
+"Cache","Observed",1296
+"Launch_Year","Median_Group",20
+"Launch_Year","Observed",1276
+"Max_Turbo_Frequency","Base_Frequency",513
+"Max_Turbo_Frequency","Observed",783

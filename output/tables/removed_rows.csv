@@ -1,0 +1,4 @@
+"Row_ID","Processor_Number","Product_Collection","Vertical_Segment","Recommended_Customer_Price","TDP","Cache"
+16,"C1000","Intel® Quark™ SE C1000 Microcontroller Series","Embedded",7.75,NA,0.0078125
+479,"D2000","Intel® Quark™ Microcontroller D2000 Series","Embedded",2.54,NA,NA
+482,"D1000","Intel® Quark™ Microcontroller D1000 Series","Embedded",2.54,0.025,NA
